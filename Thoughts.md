@@ -1,0 +1,2 @@
+- All frontend code, so no need to use fetch, let's use Promise instead.
+- 
